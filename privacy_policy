@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad - ChronoTasks</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            color: #333;
+            background: #f7f7f7;
+        }
+
+        main {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        h1 {
+            color: #222;
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            color: #333;
+            margin-top: 35px;
+        }
+
+        .date {
+            color: #777;
+            margin-bottom: 30px;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            color: #777;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<main>
+
+    <h1>Política de Privacidad de ChronoTasks</h1>
+
+    <p class="date">
+        Última actualización: 27 de agosto de 2026
+    </p>
+
+    <h2>1. Introducción</h2>
+
+    <p>
+        ChronoTasks ("la aplicación", "ChronoTasks" o "nosotros")
+        es una aplicación de organización y gestión de tareas desarrollada
+        por <strong>Orlando Ortiz</strong>.
+    </p>
+
+    <p>
+        Esta Política de Privacidad explica cómo se maneja la información
+        cuando utilizas ChronoTasks.
+    </p>
+
+    <p>
+        ChronoTasks está diseñada para funcionar principalmente de forma
+        local en el dispositivo y no requiere la creación de una cuenta
+        ni el envío de información personal a servidores externos.
+    </p>
+
+
+    <h2>2. Información que recopila ChronoTasks</h2>
+
+    <p>
+        ChronoTasks no recopila ni transmite información personal a
+        servidores externos.
+    </p>
+
+    <p>
+        La aplicación permite al usuario introducir información relacionada
+        con sus tareas, incluyendo títulos, descripciones, fechas, horarios
+        y cualquier otra información que el usuario decida introducir.
+    </p>
+
+    <p>
+        Esta información se almacena únicamente de forma local en el
+        dispositivo del usuario y no es enviada a Orlando Ortiz ni a terceros.
+    </p>
+
+
+    <h2>3. Información de ubicación</h2>
+
+    <p>
+        ChronoTasks puede utilizar los servicios de ubicación (GPS) del
+        dispositivo cuando el usuario concede el permiso correspondiente
+        y cuando una funcionalidad de la aplicación requiere dicha información.
+    </p>
+
+    <p>
+        La información de ubicación utilizada por ChronoTasks se procesa
+        localmente en el dispositivo.
+    </p>
+
+    <p>ChronoTasks:</p>
+
+    <ul>
+        <li>No recopila historiales de ubicación.</li>
+        <li>No almacena la ubicación en servidores externos.</li>
+        <li>No transmite la ubicación a Orlando Ortiz.</li>
+        <li>No comparte la ubicación con terceros.</li>
+        <li>No utiliza la ubicación para publicidad.</li>
+    </ul>
+
+    <p>
+        El usuario puede denegar o revocar el permiso de ubicación desde
+        la configuración de su dispositivo. Algunas funciones que dependan
+        de la ubicación podrían no estar disponibles si se deniega dicho permiso.
+    </p>
+
+
+    <h2>4. Almacenamiento de datos</h2>
+
+    <p>
+        Los datos creados por el usuario dentro de ChronoTasks se almacenan
+        localmente en el dispositivo.
+    </p>
+
+    <p>
+        ChronoTasks no utiliza servidores propios ni servicios externos
+        para almacenar los datos de las tareas.
+    </p>
+
+
+    <h2>5. Compartición de información</h2>
+
+    <p>
+        ChronoTasks no vende, alquila ni comparte información personal
+        del usuario con terceros.
+    </p>
+
+    <p>
+        La aplicación no incorpora servicios de publicidad, servicios de
+        analítica de terceros ni servicios externos de procesamiento de datos.
+    </p>
+
+
+    <h2>6. Servicios de terceros</h2>
+
+    <p>
+        ChronoTasks no utiliza servicios externos para recopilar, analizar
+        o almacenar los datos introducidos por el usuario.
+    </p>
+
+    <p>
+        La aplicación tampoco requiere servicios externos para funcionar
+        y puede utilizarse sin conexión a Internet.
+    </p>
+
+
+    <h2>7. Uso sin conexión</h2>
+
+    <p>
+        ChronoTasks puede utilizarse sin conexión a Internet.
+    </p>
+
+    <p>
+        Las funciones principales de creación y gestión de tareas se realizan
+        localmente en el dispositivo y no requieren que los datos sean enviados
+        a Internet.
+    </p>
+
+
+    <h2>8. Datos introducidos por el usuario</h2>
+
+    <p>
+        El usuario es responsable de la información que decida introducir
+        en ChronoTasks.
+    </p>
+
+    <p>
+        Dado que esta información se almacena localmente en el dispositivo
+        y no es transmitida por ChronoTasks a nuestros servidores, el usuario
+        debe tener en cuenta las medidas de seguridad y privacidad de su
+        propio dispositivo.
+    </p>
+
+
+    <h2>9. Privacidad de los menores</h2>
+
+    <p>
+        ChronoTasks no está específicamente dirigida a niños ni ha sido
+        diseñada como una aplicación destinada a menores.
+    </p>
+
+    <p>
+        La aplicación no requiere una cuenta ni recopila deliberadamente
+        información personal de los usuarios.
+    </p>
+
+    <p>
+        Si un menor utiliza ChronoTasks, cualquier información que introduzca
+        permanecerá almacenada localmente en el dispositivo.
+    </p>
+
+
+    <h2>10. Seguridad</h2>
+
+    <p>
+        Dado que los datos de ChronoTasks se almacenan localmente,
+        la seguridad de dichos datos depende en parte de las medidas
+        de seguridad implementadas en el dispositivo del usuario.
+    </p>
+
+    <p>
+        ChronoTasks no transmite los datos almacenados a servidores externos.
+    </p>
+
+    <p>
+        No obstante, ningún método de almacenamiento electrónico puede
+        garantizar una seguridad absoluta. Los usuarios deben mantener
+        sus dispositivos protegidos y actualizados.
+    </p>
+
+
+    <h2>11. Eliminación de datos</h2>
+
+    <p>
+        El usuario puede eliminar los datos almacenados por ChronoTasks
+        utilizando las funciones disponibles dentro de la aplicación o
+        mediante las opciones de administración de datos del sistema operativo.
+    </p>
+
+    <p>
+        Como los datos se almacenan localmente, ChronoTasks no mantiene
+        una copia de esos datos en servidores externos que deba ser eliminada.
+    </p>
+
+
+    <h2>12. Cambios en esta Política de Privacidad</h2>
+
+    <p>
+        Podemos actualizar esta Política de Privacidad cuando sea necesario,
+        por ejemplo, si se incorporan nuevas funcionalidades a ChronoTasks
+        o si cambia la forma en que se manejan los datos.
+    </p>
+
+    <p>
+        Cuando se produzcan cambios importantes, se actualizará la fecha
+        de "Última actualización" indicada al comienzo de esta política.
+    </p>
+
+
+    <h2>13. Contacto</h2>
+
+    <p>
+        Si tienes preguntas, comentarios o inquietudes relacionadas con
+        esta Política de Privacidad o con el tratamiento de datos en
+        ChronoTasks, puedes contactar con:
+    </p>
+
+    <p>
+        <strong>Responsable:</strong> Orlando Ortiz<br>
+        <strong>Aplicación:</strong> ChronoTasks<br>
+        <strong>Correo electrónico:</strong> [AGREGAR EMAIL DE CONTACTO]
+    </p>
+
+
+    <footer>
+        © 2026 Orlando Ortiz — ChronoTasks
+    </footer>
+
+</main>
+
+</body>
+</html>
